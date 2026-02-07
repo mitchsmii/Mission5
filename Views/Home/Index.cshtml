@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Tennis Enthusiast";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4 mb-4">Welcome to My Tennis Journey</h1>
+        <p class="lead">Discover the passion, skill, and excitement of tennis</p>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-6 mb-4">
+            <img src="~/images/tennis-court.svg" alt="Tennis Court" class="img-fluid rounded shadow" />
+        </div>
+        <div class="col-md-6 mb-4">
+            <img src="~/images/tennis-racket.svg" alt="Tennis Racket" class="img-fluid rounded shadow" />
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <h2 class="mb-3">Why I Love Tennis</h2>
+            <p class="mb-3">
+                Tennis has been my passion for over a decade. There's something magical about stepping onto the court, 
+                feeling the grip of the racket in your hands, and hearing the satisfying pop of the ball as it connects 
+                with the strings. Tennis is more than just a sport—it's a mental and physical challenge that teaches 
+                discipline, strategy, and perseverance.
+            </p>
+            <p class="mb-3">
+                The beauty of tennis lies in its combination of physical fitness and mental acuity. Every match requires 
+                quick thinking, strategic planning, and the ability to adapt to your opponent's style. Whether I'm playing 
+                singles or doubles, each game presents unique challenges that keep me engaged and constantly improving.
+            </p>
+            <p class="mb-4">
+                From the intense rallies that test your endurance to the precise serves that require perfect technique, 
+                tennis offers endless opportunities for growth. I've learned valuable life lessons on the court—how to 
+                handle pressure, stay focused under stress, and never give up even when the score isn't in your favor. 
+                Tennis has shaped me into a better athlete and a more resilient person.
+            </p>
+            <div class="text-center mt-4">
+                <a href="@Url.Action("Calculator", "Home")" class="btn btn-primary btn-lg">Calculate Tutoring Cost</a>
+            </div>
+        </div>
+    </div>
+</div>

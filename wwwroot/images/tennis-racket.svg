@@ -1,0 +1,29 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Racket head -->
+<ellipse cx="200" cy="200" rx="120" ry="150" fill="#ffffff" stroke="#333333" stroke-width="4"/>
+<!-- Racket strings vertical -->
+<line x1="140" y1="80" x2="140" y2="320" stroke="#cccccc" stroke-width="1"/>
+<line x1="160" y1="70" x2="160" y2="330" stroke="#cccccc" stroke-width="1"/>
+<line x1="180" y1="60" x2="180" y2="340" stroke="#cccccc" stroke-width="1"/>
+<line x1="200" y1="55" x2="200" y2="345" stroke="#cccccc" stroke-width="1"/>
+<line x1="220" y1="60" x2="220" y2="340" stroke="#cccccc" stroke-width="1"/>
+<line x1="240" y1="70" x2="240" y2="330" stroke="#cccccc" stroke-width="1"/>
+<line x1="260" y1="80" x2="260" y2="320" stroke="#cccccc" stroke-width="1"/>
+<!-- Racket strings horizontal -->
+<ellipse cx="200" cy="200" rx="120" ry="150" fill="none" stroke="#cccccc" stroke-width="1"/>
+<ellipse cx="200" cy="200" rx="100" ry="130" fill="none" stroke="#cccccc" stroke-width="1"/>
+<ellipse cx="200" cy="200" rx="80" ry="110" fill="none" stroke="#cccccc" stroke-width="1"/>
+<ellipse cx="200" cy="200" rx="60" ry="90" fill="none" stroke="#cccccc" stroke-width="1"/>
+<ellipse cx="200" cy="200" rx="40" ry="70" fill="none" stroke="#cccccc" stroke-width="1"/>
+<ellipse cx="200" cy="200" rx="20" ry="50" fill="none" stroke="#cccccc" stroke-width="1"/>
+<!-- Handle -->
+<rect x="190" y="320" width="20" height="180" fill="#8b4513" stroke="#654321" stroke-width="2"/>
+<!-- Handle grip -->
+<line x1="192" y1="340" x2="208" y2="340" stroke="#654321" stroke-width="1"/>
+<line x1="192" y1="360" x2="208" y2="360" stroke="#654321" stroke-width="1"/>
+<line x1="192" y1="380" x2="208" y2="380" stroke="#654321" stroke-width="1"/>
+<line x1="192" y1="400" x2="208" y2="400" stroke="#654321" stroke-width="1"/>
+<line x1="192" y1="420" x2="208" y2="420" stroke="#654321" stroke-width="1"/>
+<line x1="192" y1="440" x2="208" y2="440" stroke="#654321" stroke-width="1"/>
+</svg>
+
